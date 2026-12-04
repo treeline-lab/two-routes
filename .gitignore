@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Datasets are generated: the base suite under data/fsm/ by
+# `python -m blocksmith_dfa.dataset`, the prefix and fixed-position tasks by
+# `python -m mdlm.extra_tasks`.
+data/
+
+# Run trees keep their result JSON. Checkpoints and logs from new runs stay
+# local; the checkpoints the README lists are tracked.
+runs/**
+!runs/**/
+!runs/**/*.json
+runs_ext/**
+!runs_ext/**/
+!runs_ext/**/*.json
+runs_long/**
+!runs_long/**/
+!runs_long/**/*.json
+runs_attic/**
+!runs_attic/**/
+!runs_attic/**/*.json
+!runs_attic/README.md
+*.pt

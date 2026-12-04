@@ -1,0 +1,646 @@
+{
+  "summary": {
+    "pos2_is_one/ar_rope": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 0.796,
+        "own": 0.796,
+        "flip": 0.277,
+        "remap": 0.982,
+        "own_remap": 0.982
+      },
+      "flip_follow": 0.723
+    },
+    "pos2_is_one/ar_learned": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.193
+      },
+      "flip_follow": 0.807
+    },
+    "pos2_is_one/mdlm_rope": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 0.503,
+        "own": 0.666,
+        "flip": 0.333,
+        "remap": 0.542,
+        "own_remap": 0.829
+      },
+      "flip_follow": 0.667
+    },
+    "pos2_is_one/mdlm_learned": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.091
+      },
+      "flip_follow": 0.909
+    },
+    "starts_with_101/ar_rope": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 0.805,
+        "own": 0.805,
+        "flip": 0.298,
+        "remap": 0.962,
+        "own_remap": 0.962
+      },
+      "flip_follow": 0.702
+    },
+    "starts_with_101/ar_learned": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 0.939,
+        "own": 0.939,
+        "flip": 0.144
+      },
+      "flip_follow": 0.856
+    },
+    "starts_with_101/mdlm_rope": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 0.508,
+        "own": 0.554,
+        "flip": 0.432,
+        "remap": 0.733,
+        "own_remap": 0.98
+      },
+      "flip_follow": 0.568
+    },
+    "starts_with_101/mdlm_learned": {
+      "n_seeds": 5,
+      "acc": {
+        "base": 0.786,
+        "own": 0.848,
+        "flip": 0.178
+      },
+      "flip_follow": 0.822
+    }
+  },
+  "runs": [
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1337,
+      "acc": {
+        "base": 0.6874,
+        "own": 0.6874,
+        "flip": 0.3909,
+        "remap": 0.9997,
+        "own_remap": 0.9997
+      },
+      "flip_follow": 0.6091,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1338,
+      "acc": {
+        "base": 0.7268,
+        "own": 0.7268,
+        "flip": 0.2899,
+        "remap": 1.0,
+        "own_remap": 1.0
+      },
+      "flip_follow": 0.7101,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1339,
+      "acc": {
+        "base": 0.7667,
+        "own": 0.7667,
+        "flip": 0.3352,
+        "remap": 0.919,
+        "own_remap": 0.919
+      },
+      "flip_follow": 0.6648,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1340,
+      "acc": {
+        "base": 0.8903,
+        "own": 0.8903,
+        "flip": 0.2259,
+        "remap": 1.0,
+        "own_remap": 1.0
+      },
+      "flip_follow": 0.7741,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1341,
+      "acc": {
+        "base": 0.9097,
+        "own": 0.9097,
+        "flip": 0.1409,
+        "remap": 0.9896,
+        "own_remap": 0.9896
+      },
+      "flip_follow": 0.8591,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1337,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1338,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0128
+      },
+      "flip_follow": 0.9872,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1339,
+      "acc": {
+        "base": 0.9994,
+        "own": 0.9994,
+        "flip": 0.9532
+      },
+      "flip_follow": 0.0468,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1340,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1341,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1337,
+      "acc": {
+        "base": 0.5113,
+        "own": 0.5113,
+        "flip": 0.5113,
+        "remap": 0.694,
+        "own_remap": 0.7274
+      },
+      "flip_follow": 0.4887,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1338,
+      "acc": {
+        "base": 0.5143,
+        "own": 0.8966,
+        "flip": 0.1165,
+        "remap": 0.5134,
+        "own_remap": 0.9103
+      },
+      "flip_follow": 0.8835,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1339,
+      "acc": {
+        "base": 0.4896,
+        "own": 0.534,
+        "flip": 0.444,
+        "remap": 0.4994,
+        "own_remap": 0.8591
+      },
+      "flip_follow": 0.556,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1340,
+      "acc": {
+        "base": 0.5128,
+        "own": 0.899,
+        "flip": 0.1052,
+        "remap": 0.5122,
+        "own_remap": 0.8704
+      },
+      "flip_follow": 0.8948,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1341,
+      "acc": {
+        "base": 0.489,
+        "own": 0.489,
+        "flip": 0.489,
+        "remap": 0.4917,
+        "own_remap": 0.7801
+      },
+      "flip_follow": 0.511,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1337,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1338,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1339,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.4547
+      },
+      "flip_follow": 0.5453,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1340,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "pos2_is_one",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1341,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.0
+      },
+      "flip_follow": 1.0,
+      "n": 3356
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1337,
+      "acc": {
+        "base": 0.5976,
+        "own": 0.5976,
+        "flip": 0.4621,
+        "remap": 0.9994,
+        "own_remap": 0.9994
+      },
+      "flip_follow": 0.5379,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1338,
+      "acc": {
+        "base": 0.9685,
+        "own": 0.9685,
+        "flip": 0.3421,
+        "remap": 0.9997,
+        "own_remap": 0.9997
+      },
+      "flip_follow": 0.6579,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1339,
+      "acc": {
+        "base": 0.5003,
+        "own": 0.5003,
+        "flip": 0.4997,
+        "remap": 0.8118,
+        "own_remap": 0.8118
+      },
+      "flip_follow": 0.5003,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1340,
+      "acc": {
+        "base": 1.0,
+        "own": 1.0,
+        "flip": 0.1404,
+        "remap": 0.9997,
+        "own_remap": 0.9997
+      },
+      "flip_follow": 0.8596,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "rope",
+      "seed": 1341,
+      "acc": {
+        "base": 0.9566,
+        "own": 0.9566,
+        "flip": 0.0452,
+        "remap": 1.0,
+        "own_remap": 1.0
+      },
+      "flip_follow": 0.9548,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1337,
+      "acc": {
+        "base": 0.9921,
+        "own": 0.9921,
+        "flip": 0.0087
+      },
+      "flip_follow": 0.9913,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1338,
+      "acc": {
+        "base": 0.9257,
+        "own": 0.9257,
+        "flip": 0.167
+      },
+      "flip_follow": 0.833,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1339,
+      "acc": {
+        "base": 0.995,
+        "own": 0.995,
+        "flip": 0.2241
+      },
+      "flip_follow": 0.7759,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1340,
+      "acc": {
+        "base": 0.9315,
+        "own": 0.9315,
+        "flip": 0.0574
+      },
+      "flip_follow": 0.9426,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "ar",
+      "pe": "learned",
+      "seed": 1341,
+      "acc": {
+        "base": 0.8529,
+        "own": 0.8529,
+        "flip": 0.2608
+      },
+      "flip_follow": 0.7392,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1337,
+      "acc": {
+        "base": 0.5038,
+        "own": 0.5457,
+        "flip": 0.4519,
+        "remap": 0.722,
+        "own_remap": 0.979
+      },
+      "flip_follow": 0.5481,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1338,
+      "acc": {
+        "base": 0.5003,
+        "own": 0.5003,
+        "flip": 0.5003,
+        "remap": 0.9403,
+        "own_remap": 1.0
+      },
+      "flip_follow": 0.4997,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1339,
+      "acc": {
+        "base": 0.5003,
+        "own": 0.5012,
+        "flip": 0.5003,
+        "remap": 0.6448,
+        "own_remap": 1.0
+      },
+      "flip_follow": 0.4997,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1340,
+      "acc": {
+        "base": 0.5402,
+        "own": 0.7252,
+        "flip": 0.2086,
+        "remap": 0.537,
+        "own_remap": 0.9461
+      },
+      "flip_follow": 0.7914,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "rope",
+      "seed": 1341,
+      "acc": {
+        "base": 0.4965,
+        "own": 0.4962,
+        "flip": 0.4965,
+        "remap": 0.8226,
+        "own_remap": 0.9752
+      },
+      "flip_follow": 0.5035,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1337,
+      "acc": {
+        "base": 0.5714,
+        "own": 0.8173,
+        "flip": 0.1871
+      },
+      "flip_follow": 0.8129,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1338,
+      "acc": {
+        "base": 0.6824,
+        "own": 0.7048,
+        "flip": 0.3138
+      },
+      "flip_follow": 0.6862,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1339,
+      "acc": {
+        "base": 0.9968,
+        "own": 0.993,
+        "flip": 0.0781
+      },
+      "flip_follow": 0.9219,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1340,
+      "acc": {
+        "base": 0.8252,
+        "own": 0.8668,
+        "flip": 0.1393
+      },
+      "flip_follow": 0.8607,
+      "n": 3432
+    },
+    {
+      "task": "starts_with_101",
+      "arch": "mdlm",
+      "pe": "learned",
+      "seed": 1341,
+      "acc": {
+        "base": 0.8566,
+        "own": 0.8561,
+        "flip": 0.1725
+      },
+      "flip_follow": 0.8275,
+      "n": 3432
+    }
+  ]
+}

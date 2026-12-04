@@ -1,0 +1,101 @@
+{
+  "config": {
+    "task": "ends_with_10101",
+    "model_size": "deeper",
+    "pos_encoding": "rope",
+    "arch": "ar",
+    "label_position": "append",
+    "mask_mode": "label_only",
+    "num_loops": 0,
+    "block_width": 0,
+    "untied_depth": 0,
+    "dense_supervision": false,
+    "seed": 1342,
+    "max_iters": 2000,
+    "warmup_iters": 200,
+    "batch_size": 64,
+    "lr_max": 0.0003,
+    "lr_min": 3e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_batches": 16,
+    "early_stop_patience": 6,
+    "device": "cuda"
+  },
+  "num_states": 6,
+  "device": "cuda",
+  "iters_run": 450,
+  "wall_seconds": 78.12083435058594,
+  "best_val": 1.0,
+  "final": {
+    "val": 1.0,
+    "test_short": 0.9458809380637402,
+    "test_long": 0.6002397362900809
+  },
+  "history": [
+    {
+      "iter": 50,
+      "loss": 0.6607294082641602,
+      "val": 0.6083984375,
+      "test_short": 0.5419921875,
+      "test_long": 0.5
+    },
+    {
+      "iter": 100,
+      "loss": 0.4637969136238098,
+      "val": 0.685546875,
+      "test_short": 0.689453125,
+      "test_long": 0.5703125
+    },
+    {
+      "iter": 150,
+      "loss": 0.26872551441192627,
+      "val": 0.6162109375,
+      "test_short": 0.5146484375,
+      "test_long": 0.51953125
+    },
+    {
+      "iter": 200,
+      "loss": 0.0006898759747855365,
+      "val": 1.0,
+      "test_short": 0.9814453125,
+      "test_long": 0.7109375
+    },
+    {
+      "iter": 250,
+      "loss": 8.317708852700889e-05,
+      "val": 1.0,
+      "test_short": 0.939453125,
+      "test_long": 0.5859375
+    },
+    {
+      "iter": 300,
+      "loss": 5.2606606914196163e-05,
+      "val": 1.0,
+      "test_short": 0.9501953125,
+      "test_long": 0.607421875
+    },
+    {
+      "iter": 350,
+      "loss": 4.050191637361422e-05,
+      "val": 1.0,
+      "test_short": 0.953125,
+      "test_long": 0.6142578125
+    },
+    {
+      "iter": 400,
+      "loss": 3.2846975955180824e-05,
+      "val": 1.0,
+      "test_short": 0.9560546875,
+      "test_long": 0.62109375
+    },
+    {
+      "iter": 450,
+      "loss": 3.6543886380968615e-05,
+      "val": 1.0,
+      "test_short": 0.9580078125,
+      "test_long": 0.623046875
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "config": {
+    "task": "ends_with_1010",
+    "model_size": "medium",
+    "pos_encoding": "rope",
+    "arch": "mdlm",
+    "label_position": "append",
+    "mask_mode": "label_only",
+    "num_loops": 0,
+    "dense_supervision": false,
+    "seed": 1338,
+    "max_iters": 2500,
+    "warmup_iters": 200,
+    "batch_size": 64,
+    "lr_max": 0.0003,
+    "lr_min": 3e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_batches": 16,
+    "early_stop_patience": 6,
+    "device": "cuda"
+  },
+  "num_states": 5,
+  "device": "cuda",
+  "iters_run": 400,
+  "wall_seconds": 26.159905672073364,
+  "best_val": 1.0,
+  "final": {
+    "val": 1.0,
+    "test_short": 0.9945717732207479,
+    "test_long": 0.8512866546977857
+  },
+  "history": [
+    {
+      "iter": 50,
+      "loss": 0.6556008458137512,
+      "val": 0.5556640625,
+      "test_short": 0.5224609375,
+      "test_long": 0.5068359375
+    },
+    {
+      "iter": 100,
+      "loss": 0.5386671423912048,
+      "val": 0.7890625,
+      "test_short": 0.7841796875,
+      "test_long": 0.68359375
+    },
+    {
+      "iter": 150,
+      "loss": 0.002230297541245818,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.8134765625
+    },
+    {
+      "iter": 200,
+      "loss": 0.0003833282389678061,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.689453125
+    },
+    {
+      "iter": 250,
+      "loss": 7.022861245786771e-05,
+      "val": 1.0,
+      "test_short": 0.9873046875,
+      "test_long": 0.8623046875
+    },
+    {
+      "iter": 300,
+      "loss": 3.845699393423274e-05,
+      "val": 1.0,
+      "test_short": 0.9951171875,
+      "test_long": 0.8544921875
+    },
+    {
+      "iter": 350,
+      "loss": 3.1134339224081486e-05,
+      "val": 1.0,
+      "test_short": 0.99609375,
+      "test_long": 0.849609375
+    },
+    {
+      "iter": 400,
+      "loss": 2.4875156668713316e-05,
+      "val": 1.0,
+      "test_short": 0.99609375,
+      "test_long": 0.8515625
+    }
+  ]
+}

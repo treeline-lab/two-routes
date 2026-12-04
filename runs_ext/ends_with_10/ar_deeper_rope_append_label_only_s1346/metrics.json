@@ -1,0 +1,94 @@
+{
+  "config": {
+    "task": "ends_with_10",
+    "model_size": "deeper",
+    "pos_encoding": "rope",
+    "arch": "ar",
+    "label_position": "append",
+    "mask_mode": "label_only",
+    "num_loops": 0,
+    "block_width": 0,
+    "untied_depth": 0,
+    "dense_supervision": false,
+    "seed": 1346,
+    "max_iters": 2000,
+    "warmup_iters": 200,
+    "batch_size": 64,
+    "lr_max": 0.0003,
+    "lr_min": 3e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_batches": 16,
+    "early_stop_patience": 6,
+    "device": "cuda"
+  },
+  "num_states": 3,
+  "device": "cuda",
+  "iters_run": 400,
+  "wall_seconds": 78.83306384086609,
+  "best_val": 1.0,
+  "final": {
+    "val": 1.0,
+    "test_short": 1.0,
+    "test_long": 0.9602427921092564
+  },
+  "history": [
+    {
+      "iter": 50,
+      "loss": 0.6938225030899048,
+      "val": 0.5478515625,
+      "test_short": 0.560546875,
+      "test_long": 0.5263671875
+    },
+    {
+      "iter": 100,
+      "loss": 0.3492192029953003,
+      "val": 0.87109375,
+      "test_short": 0.87890625,
+      "test_long": 0.8291015625
+    },
+    {
+      "iter": 150,
+      "loss": 0.00017381474026478827,
+      "val": 1.0,
+      "test_short": 0.9990234375,
+      "test_long": 0.9453125
+    },
+    {
+      "iter": 200,
+      "loss": 6.216505425982177e-05,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9599609375
+    },
+    {
+      "iter": 250,
+      "loss": 5.940958726569079e-05,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.958984375
+    },
+    {
+      "iter": 300,
+      "loss": 4.291741061024368e-05,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9609375
+    },
+    {
+      "iter": 350,
+      "loss": 3.071996979997493e-05,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9609375
+    },
+    {
+      "iter": 400,
+      "loss": 2.6583176804706454e-05,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9619140625
+    }
+  ]
+}

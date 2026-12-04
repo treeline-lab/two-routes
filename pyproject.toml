@@ -1,0 +1,39 @@
+[project]
+name = "mdlm"
+version = "0.1.0"
+description = "Masked diffusion vs. autoregressive transformers on regular-language recognition: matched causal and bidirectional recognizers and their length generalization."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "James E. Allchin" }]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "blocksmith-lm",
+    "matplotlib>=3.10",
+    "numpy>=2.0",
+    "torch~=2.11.0",
+    "tqdm>=4.67",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "mdlm"
+module-root = ""
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+# blocksmith-lm supplies the transformer building blocks and, from 0.9.0, the
+# DFA task suite and dataset generation this package trains on.
+blocksmith-lm = { git = "https://github.com/treeline-lab/blocksmith-lm.git", rev = "v0.10.0-dfa-package" }
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+extend-select = ["UP"]
+ignore = ["F722"]

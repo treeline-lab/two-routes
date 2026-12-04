@@ -1,0 +1,94 @@
+{
+  "config": {
+    "task": "pos2_is_one",
+    "model_size": "large",
+    "pos_encoding": "rope",
+    "arch": "ar",
+    "label_position": "append",
+    "mask_mode": "label_only",
+    "num_loops": 0,
+    "block_width": 0,
+    "untied_depth": 0,
+    "dense_supervision": false,
+    "seed": 1337,
+    "max_iters": 3000,
+    "warmup_iters": 200,
+    "batch_size": 64,
+    "lr_max": 0.0003,
+    "lr_min": 3e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_batches": 16,
+    "early_stop_patience": 6,
+    "device": "cuda"
+  },
+  "num_states": 5,
+  "device": "cuda",
+  "iters_run": 400,
+  "wall_seconds": 110.35230851173401,
+  "best_val": 1.0,
+  "final": {
+    "val": 1.0,
+    "test_short": 1.0,
+    "test_long": 0.9979141835518475
+  },
+  "history": [
+    {
+      "iter": 50,
+      "loss": 0.4697982668876648,
+      "val": 0.669921875,
+      "test_short": 0.662109375,
+      "test_long": 0.58984375
+    },
+    {
+      "iter": 100,
+      "loss": 0.10113372653722763,
+      "val": 0.9453125,
+      "test_short": 0.9033203125,
+      "test_long": 0.82421875
+    },
+    {
+      "iter": 150,
+      "loss": 9.925888662110083e-06,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9912109375
+    },
+    {
+      "iter": 200,
+      "loss": 5.830041573062772e-06,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.994140625
+    },
+    {
+      "iter": 250,
+      "loss": 3.2503032798558706e-06,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9970703125
+    },
+    {
+      "iter": 300,
+      "loss": 3.140409262414323e-06,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9970703125
+    },
+    {
+      "iter": 350,
+      "loss": 1.8756801409836044e-06,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.998046875
+    },
+    {
+      "iter": 400,
+      "loss": 1.6204979829126387e-06,
+      "val": 1.0,
+      "test_short": 1.0,
+      "test_long": 0.9990234375
+    }
+  ]
+}

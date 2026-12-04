@@ -1,0 +1,92 @@
+{
+  "config": {
+    "task": "starts_with_1010",
+    "model_size": "small",
+    "pos_encoding": "learned",
+    "arch": "mdlm",
+    "label_position": "append",
+    "mask_mode": "label_only",
+    "num_loops": 0,
+    "dense_supervision": false,
+    "seed": 1339,
+    "max_iters": 2500,
+    "warmup_iters": 200,
+    "batch_size": 64,
+    "lr_max": 0.0003,
+    "lr_min": 3e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_batches": 16,
+    "early_stop_patience": 6,
+    "device": "cuda"
+  },
+  "num_states": 6,
+  "device": "cuda",
+  "iters_run": 400,
+  "wall_seconds": 12.17123818397522,
+  "best_val": 1.0,
+  "final": {
+    "val": 1.0,
+    "test_short": 0.968014484007242,
+    "test_long": 0.8411606341609333
+  },
+  "history": [
+    {
+      "iter": 50,
+      "loss": 0.749554455280304,
+      "val": 0.53515625,
+      "test_short": 0.4990234375,
+      "test_long": 0.46875
+    },
+    {
+      "iter": 100,
+      "loss": 0.24295589327812195,
+      "val": 0.9228515625,
+      "test_short": 0.76171875,
+      "test_long": 0.6201171875
+    },
+    {
+      "iter": 150,
+      "loss": 0.0012499794829636812,
+      "val": 1.0,
+      "test_short": 0.9296875,
+      "test_long": 0.7578125
+    },
+    {
+      "iter": 200,
+      "loss": 0.0010813716799020767,
+      "val": 1.0,
+      "test_short": 0.951171875,
+      "test_long": 0.8017578125
+    },
+    {
+      "iter": 250,
+      "loss": 0.0002935308148153126,
+      "val": 1.0,
+      "test_short": 0.9580078125,
+      "test_long": 0.8154296875
+    },
+    {
+      "iter": 300,
+      "loss": 0.00018658419139683247,
+      "val": 1.0,
+      "test_short": 0.9658203125,
+      "test_long": 0.8466796875
+    },
+    {
+      "iter": 350,
+      "loss": 0.00017792520520742983,
+      "val": 1.0,
+      "test_short": 0.9677734375,
+      "test_long": 0.8466796875
+    },
+    {
+      "iter": 400,
+      "loss": 9.750252502271906e-05,
+      "val": 1.0,
+      "test_short": 0.9677734375,
+      "test_long": 0.85546875
+    }
+  ]
+}

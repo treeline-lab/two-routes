@@ -1,0 +1,106 @@
+{
+  "config": {
+    "task": "ends_with_10101",
+    "model_size": "deeper",
+    "pos_encoding": "rope",
+    "arch": "mdlm",
+    "label_position": "prepend",
+    "mask_mode": "label_only",
+    "num_loops": 0,
+    "dense_supervision": false,
+    "seed": 1338,
+    "max_iters": 2500,
+    "warmup_iters": 200,
+    "batch_size": 64,
+    "lr_max": 0.0003,
+    "lr_min": 3e-05,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "eval_every": 50,
+    "eval_batches": 16,
+    "early_stop_patience": 6,
+    "device": "cuda"
+  },
+  "num_states": 6,
+  "device": "cuda",
+  "iters_run": 500,
+  "wall_seconds": 44.86295223236084,
+  "best_val": 1.0,
+  "final": {
+    "val": 1.0,
+    "test_short": 0.9771497294046904,
+    "test_long": 0.5403056637698531
+  },
+  "history": [
+    {
+      "iter": 50,
+      "loss": 0.7481499910354614,
+      "val": 0.56640625,
+      "test_short": 0.486328125,
+      "test_long": 0.48046875
+    },
+    {
+      "iter": 100,
+      "loss": 0.605002760887146,
+      "val": 0.603515625,
+      "test_short": 0.5498046875,
+      "test_long": 0.517578125
+    },
+    {
+      "iter": 150,
+      "loss": 0.3916623592376709,
+      "val": 0.8095703125,
+      "test_short": 0.6220703125,
+      "test_long": 0.51953125
+    },
+    {
+      "iter": 200,
+      "loss": 0.47109076380729675,
+      "val": 0.6123046875,
+      "test_short": 0.5146484375,
+      "test_long": 0.51953125
+    },
+    {
+      "iter": 250,
+      "loss": 0.0004673945368267596,
+      "val": 1.0,
+      "test_short": 0.9072265625,
+      "test_long": 0.5361328125
+    },
+    {
+      "iter": 300,
+      "loss": 8.641849126433954e-05,
+      "val": 1.0,
+      "test_short": 0.9619140625,
+      "test_long": 0.5478515625
+    },
+    {
+      "iter": 350,
+      "loss": 6.643882079515606e-05,
+      "val": 1.0,
+      "test_short": 0.9677734375,
+      "test_long": 0.55078125
+    },
+    {
+      "iter": 400,
+      "loss": 4.9166701501235366e-05,
+      "val": 1.0,
+      "test_short": 0.9736328125,
+      "test_long": 0.5498046875
+    },
+    {
+      "iter": 450,
+      "loss": 4.8652484110789374e-05,
+      "val": 1.0,
+      "test_short": 0.9755859375,
+      "test_long": 0.5498046875
+    },
+    {
+      "iter": 500,
+      "loss": 3.495744022075087e-05,
+      "val": 1.0,
+      "test_short": 0.9814453125,
+      "test_long": 0.5498046875
+    }
+  ]
+}
